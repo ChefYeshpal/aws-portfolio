@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta
+      name="description"
+      content="Dhruva Choudhary is a first-year Electrical Engineering student at SATI Vidisha."
+    >
+    <title>Dhruva Choudhary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="navbar page">
+        <h1 class="site-name"><a href="#main">Dhruva Choudhary</a></h1>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li class="nav-dropdown">
+              <button class="projects-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="desktop-projects-menu">Projects</button>
+              <ul class="dropdown-menu" id="desktop-projects-menu" hidden>
+                <li><a href="#software-projects">Software</a></li>
+                <li><a href="#hardware-projects">Hardware</a></li>
+              </ul>
+            </li>
+            <li><a href="#learning">Learning</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+        <nav class="mobile-nav" id="mobile-nav" aria-label="Main navigation" hidden>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li class="mobile-projects">
+              <button class="mobile-projects-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mobile-projects-menu">Projects</button>
+              <ul id="mobile-projects-menu" hidden>
+                <li><a href="#software-projects">Software</a></li>
+                <li><a href="#hardware-projects">Hardware</a></li>
+              </ul>
+            </li>
+            <li><a href="#learning">Learning</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page main-content" id="main">
+      <header class="intro">
+        <p>I’m a first-year B.Tech Electrical Engineering student at SATI Vidisha, affiliated with RGPV, and I’m from Bhopal.</p>
+        <nav class="contact-links" id="contact" aria-label="Contact and profiles">
+          <a href="https://github.com/ChefYeshpal">GitHub</a>
+          <a href="https://www.linkedin.com/in/dhruvalization/">LinkedIn</a>
+          <a href="mailto:chefyeshpal@proton.me">Email</a>
+        </nav>
+      </header>
+
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <p>I’m interested in tech, design and architecture, and I work on personal projects. I’m applying to my college AWS club.</p>
+        <p>My first-year subjects include Basic Electrical Engineering and Basic Electronics.</p>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Skills</h2>
+        <dl class="skills-list">
+          <div class="skill-row">
+            <dt>Programming</dt>
+            <dd>Python, Bash, React</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Hardware</dt>
+            <dd>Arduino</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Systems and tools</dt>
+            <dd>Linux (Ubuntu), Git/GitHub</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="project-list">
+          <section class="project-group" aria-labelledby="software-projects">
+            <h3 id="software-projects">Software</h3>
+            <article class="project">
+              <h4>SmartFreight AI</h4>
+              <p>I worked on the frontend of this Smart India Hackathon team project for maritime freight rate forecasting and decision support.</p>
+              <p class="tools">Tools: React, Vite</p>
+            </article>
+            <article class="project">
+              <h4>systemcheckscripts</h4>
+              <p>I wrote Bash scripts to monitor laptop battery, CPU, memory and disk, using Python for analysis.</p>
+              <p class="tools">Tools: Bash, Python</p>
+            </article>
+          </section>
+          <section class="project-group" aria-labelledby="hardware-projects">
+            <h3 id="hardware-projects">Hardware</h3>
+            <article class="project">
+              <h4>Autonomous robot</h4>
+              <p>I built an Arduino autonomous robot with obstacle and ledge detection and an OLED status display.</p>
+              <p class="tools">Tools: Arduino, OLED display</p>
+            </article>
+            <article class="project">
+              <h4>Multi-sensor setup</h4>
+              <p>I put together an Arduino Nano setup with light, IR, temperature/humidity, flame and ultrasonic sensors.</p>
+              <p class="tools">Tools: Arduino Nano, sensors</p>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <section class="section" id="learning" aria-labelledby="learning-heading">
+        <h2 id="learning-heading">Learning goals</h2>
+        <ul>
+          <li>I want to learn AWS fundamentals, including S3 and Amplify.</li>
+          <li>I want to build a DIY study lamp with adjustable brightness and colour temperature.</li>
+          <li>I want to get better at web development.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="aws-hosting" aria-labelledby="aws-heading">
+        <h2 id="aws-heading">AWS hosting</h2>
+        <p>I could host this site with Amplify or S3, but I have not deployed it that way.</p>
+
+        <h3>Amplify</h3>
+        <ol>
+          <li>I would connect the GitHub repository to Amplify.</li>
+          <li>I would choose the branch to deploy.</li>
+          <li>I would deploy the site.</li>
+        </ol>
+        <p>When I push changes to the selected branch, Amplify redeploys the site and provides HTTPS.</p>
+
+        <h3>S3</h3>
+        <ol>
+          <li>I would create a bucket.</li>
+          <li>I would upload the site files.</li>
+          <li>I would enable static website hosting and set <code>index.html</code> as the index document.</li>
+          <li>I would turn off the Block Public Access settings that prevent the public-read policy from working.</li>
+          <li>I would add a bucket policy that allows public read access to the site files.</li>
+          <li>The S3 website endpoint supports HTTP only, so I would use CloudFront for HTTPS.</li>
+        </ol>
+        <p>A public-read policy makes the bucket’s objects readable by anyone, so I would keep only public website files in this bucket.</p>
+      </section>
+    </main>
+  </body>
+</html>
